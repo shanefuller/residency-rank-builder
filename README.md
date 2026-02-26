@@ -1,6 +1,6 @@
 # Residency Rank List Builder
 
-A weighted decision-matrix spreadsheet that helps medical students build data-driven residency match lists. Score programs across customizable criteria, assign importance weights, and let the math surface your best-fit programs — while keeping your gut feeling in the picture.
+A weighted decision-matrix spreadsheet that helps medical students build data-driven residency match lists. Score programs across customizable criteria, assign importance weights, and let the math surface your best-fit programs — while keeping your gut feeling in the picture. Wanted to help my girlfriend Cat as she prepped for Match Day! Figured her friends could use it too!
 
 **[⬇️ Download the template](./residency_rank_template.xlsx)** (no code required — just open in Excel or Google Sheets)
 
